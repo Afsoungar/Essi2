@@ -1,8 +1,8 @@
 metadata:
-  active_proxies: 2
-  generated: '2026-12-07T03:36:01.273389'
+  active_proxies: 4
+  generated: '2026-12-07T21:57:23.120013'
   source: Iran Proxy Manager
-  total_proxies: 56
+  total_proxies: 82
 proxies:
 - name: 81.12.28.35:3129
   port: 3129
@@ -295,6 +295,173 @@ proxies:
   server: 86.104.84.62
   type: http
   udp: true
+- alterId: 4
+  cipher: auto
+  name: 37.32.23.122:443
+  network: ws
+  port: 443
+  server: 37.32.23.122
+  sni: 37.32.23.122
+  tls: true
+  type: vmess
+  udp: true
+  uuid: d12bc882-43c7-415e-87c5-2a7fdc8371c0
+  ws-opts:
+    headers:
+      Host: 37.32.23.122
+    path: /websocket/
+- alterId: 4
+  cipher: auto
+  name: 185.143.233.114:80 (90ms)
+  network: ws
+  port: 80
+  server: 185.143.233.114
+  tls: false
+  type: vmess
+  udp: true
+  uuid: cf7f2d7c-d4f8-469a-bfd5-97484bb98d2c
+  ws-opts:
+    headers:
+      Host: 185.143.233.114
+    path: /
+- alterId: 4
+  cipher: auto
+  name: 185.143.234.120:80 (90ms)
+  network: ws
+  port: 80
+  server: 185.143.234.120
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  ws-opts:
+    headers:
+      Host: koochehpas.com
+    path: /graphql
+- alterId: 4
+  cipher: auto
+  name: 185.24.255.24:80
+  network: ws
+  port: 80
+  server: 185.24.255.24
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 80abb903-24e0-4dbd-9c2f-a57e9a267555
+  ws-opts:
+    headers:
+      Host: 185.24.255.24
+    path: /ws
+- name: 158.58.187.50:3129
+  port: 3129
+  server: 158.58.187.50
+  type: http
+  udp: true
+- name: 178.252.171.226:8080
+  port: 8080
+  server: 178.252.171.226
+  type: http
+  udp: true
+- name: 80.191.46.61:1090
+  port: 1090
+  server: 80.191.46.61
+  type: http
+  udp: true
+- name: 80.191.46.62:1090
+  port: 1090
+  server: 80.191.46.62
+  type: http
+  udp: true
+- name: 78.39.253.48:8080
+  port: 8080
+  server: 78.39.253.48
+  type: http
+  udp: true
+- name: 78.157.46.76:8090
+  port: 8090
+  server: 78.157.46.76
+  type: http
+  udp: true
+- name: 158.58.187.50:8080
+  port: 8080
+  server: 158.58.187.50
+  type: socks5
+  udp: true
+- name: 5.200.72.61:3128
+  port: 3128
+  server: 5.200.72.61
+  type: socks5
+  udp: true
+- name: 185.112.35.184:3128
+  port: 3128
+  server: 185.112.35.184
+  type: socks5
+  udp: true
+- name: 94.183.150.152:1080
+  port: 1080
+  server: 94.183.150.152
+  type: socks5
+  udp: true
+- name: 37.32.43.137:1080
+  port: 1080
+  server: 37.32.43.137
+  type: socks5
+  udp: true
+- name: 185.140.232.21:1400
+  port: 1400
+  server: 185.140.232.21
+  type: socks5
+  udp: true
+- name: 5.144.133.195:9050
+  port: 9050
+  server: 5.144.133.195
+  type: socks5
+  udp: true
+- name: 185.109.244.69:8080
+  port: 8080
+  server: 185.109.244.69
+  type: socks5
+  udp: true
+- name: 2.188.210.83:4443
+  port: 4443
+  server: 2.188.210.83
+  type: socks5
+  udp: true
+- name: 2.179.71.54:1080
+  port: 1080
+  server: 2.179.71.54
+  type: socks5
+  udp: true
+- name: 87.107.68.231:1081
+  port: 1081
+  server: 87.107.68.231
+  type: socks5
+  udp: true
+- name: 93.118.123.196:1080
+  port: 1080
+  server: 93.118.123.196
+  type: socks5
+  udp: true
+- name: 84.241.25.131:10808
+  port: 10808
+  server: 84.241.25.131
+  type: socks5
+  udp: true
+- name: 91.92.129.8:10808
+  port: 10808
+  server: 91.92.129.8
+  type: socks5
+  udp: true
+- name: 62.60.210.173:1080
+  port: 1080
+  server: 62.60.210.173
+  type: socks5
+  udp: true
+- name: 93.118.123.196:1081
+  port: 1081
+  server: 93.118.123.196
+  type: socks5
+  udp: true
 proxy-groups:
 - interval: 300
   name: 🚀 Auto Select
@@ -355,6 +522,32 @@ proxy-groups:
   - 185.109.244.69:8080
   - 158.58.187.50:8080
   - 86.104.84.62:8080
+  - 37.32.23.122:443
+  - 185.143.233.114:80 (90ms)
+  - 185.143.234.120:80 (90ms)
+  - 185.24.255.24:80
+  - 158.58.187.50:3129
+  - 178.252.171.226:8080
+  - 80.191.46.61:1090
+  - 80.191.46.62:1090
+  - 78.39.253.48:8080
+  - 78.157.46.76:8090
+  - 158.58.187.50:8080
+  - 5.200.72.61:3128
+  - 185.112.35.184:3128
+  - 94.183.150.152:1080
+  - 37.32.43.137:1080
+  - 185.140.232.21:1400
+  - 5.144.133.195:9050
+  - 185.109.244.69:8080
+  - 2.188.210.83:4443
+  - 2.179.71.54:1080
+  - 87.107.68.231:1081
+  - 93.118.123.196:1080
+  - 84.241.25.131:10808
+  - 91.92.129.8:10808
+  - 62.60.210.173:1080
+  - 93.118.123.196:1081
   type: url-test
   url: http://www.gstatic.com/generate_204
 - name: 🌍 Proxy
