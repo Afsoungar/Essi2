@@ -1,8 +1,8 @@
 metadata:
-  active_proxies: 5
-  generated: '2026-12-13T02:28:01.924589'
+  active_proxies: 8
+  generated: '2026-12-13T14:48:25.467938'
   source: Iran Proxy Manager
-  total_proxies: 58
+  total_proxies: 79
 proxies:
 - alterId: 4
   cipher: auto
@@ -358,6 +358,111 @@ proxies:
   server: 5.63.9.218
   type: http
   udp: true
+- name: 81.90.144.171:9000
+  port: 9000
+  server: 81.90.144.171
+  type: http
+  udp: true
+- name: 93.118.123.196:1081
+  port: 1081
+  server: 93.118.123.196
+  type: http
+  udp: true
+- name: 5.144.133.195:9050
+  port: 9050
+  server: 5.144.133.195
+  type: http
+  udp: true
+- name: 31.25.92.114:8080
+  port: 8080
+  server: 31.25.92.114
+  type: socks5
+  udp: true
+- name: 2.186.116.14:8080
+  port: 8080
+  server: 2.186.116.14
+  type: socks5
+  udp: true
+- name: 2.188.229.150:7020
+  port: 7020
+  server: 2.188.229.150
+  type: socks5
+  udp: true
+- name: 5.57.32.204:10808
+  port: 10808
+  server: 5.57.32.204
+  type: socks5
+  udp: true
+- name: 5.202.191.225:8080
+  port: 8080
+  server: 5.202.191.225
+  type: socks5
+  udp: true
+- name: 46.209.217.108:8088
+  port: 8088
+  server: 46.209.217.108
+  type: socks5
+  udp: true
+- name: 93.118.135.176:1080
+  port: 1080
+  server: 93.118.135.176
+  type: socks5
+  udp: true
+- name: 80.210.50.126:9999
+  port: 9999
+  server: 80.210.50.126
+  type: socks5
+  udp: true
+- name: 81.29.249.82:5071
+  port: 5071
+  server: 81.29.249.82
+  type: socks5
+  udp: true
+- name: 195.158.230.124:10803
+  port: 10803
+  server: 195.158.230.124
+  type: socks5
+  udp: true
+- name: 188.213.196.103:10808
+  port: 10808
+  server: 188.213.196.103
+  type: socks5
+  udp: true
+- name: 2.184.51.130:10800
+  port: 10800
+  server: 2.184.51.130
+  type: socks5
+  udp: true
+- name: 46.209.15.187:8080
+  port: 8080
+  server: 46.209.15.187
+  type: http
+  udp: true
+- name: 2.144.6.41:8118 (2471ms)
+  port: 8118
+  server: 2.144.6.41
+  type: http
+  udp: true
+- name: 81.12.89.73:8080
+  port: 8080
+  server: 81.12.89.73
+  type: http
+  udp: true
+- name: 188.136.208.253:8080 (8641ms)
+  port: 8080
+  server: 188.136.208.253
+  type: http
+  udp: true
+- name: 5.160.100.70:8080
+  port: 8080
+  server: 5.160.100.70
+  type: http
+  udp: true
+- name: 188.121.157.114:8080 (2196ms)
+  port: 8080
+  server: 188.121.157.114
+  type: http
+  udp: true
 proxy-groups:
 - interval: 300
   name: 🚀 Auto Select
@@ -420,6 +525,27 @@ proxy-groups:
   - 85.133.162.34:8080
   - 78.157.46.76:8090 (6069ms)
   - 5.63.9.218:10818
+  - 81.90.144.171:9000
+  - 93.118.123.196:1081
+  - 5.144.133.195:9050
+  - 31.25.92.114:8080
+  - 2.186.116.14:8080
+  - 2.188.229.150:7020
+  - 5.57.32.204:10808
+  - 5.202.191.225:8080
+  - 46.209.217.108:8088
+  - 93.118.135.176:1080
+  - 80.210.50.126:9999
+  - 81.29.249.82:5071
+  - 195.158.230.124:10803
+  - 188.213.196.103:10808
+  - 2.184.51.130:10800
+  - 46.209.15.187:8080
+  - 2.144.6.41:8118 (2471ms)
+  - 81.12.89.73:8080
+  - 188.136.208.253:8080 (8641ms)
+  - 5.160.100.70:8080
+  - 188.121.157.114:8080 (2196ms)
   type: url-test
   url: http://www.gstatic.com/generate_204
 - name: 🌍 Proxy
