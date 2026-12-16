@@ -1,8 +1,8 @@
 metadata:
   active_proxies: 4
-  generated: '2026-12-16T04:48:57.783504'
+  generated: '2026-12-16T21:16:20.855418'
   source: Iran Proxy Manager
-  total_proxies: 53
+  total_proxies: 67
 proxies:
 - name: 5.200.72.62:3129
   port: 3129
@@ -333,6 +333,76 @@ proxies:
   server: 78.157.46.76
   type: http
   udp: true
+- name: 46.209.207.158:8080
+  port: 8080
+  server: 46.209.207.158
+  type: http
+  udp: true
+- name: 46.209.15.187:8080
+  port: 8080
+  server: 46.209.15.187
+  type: socks5
+  udp: true
+- name: 109.122.240.157:8118
+  port: 8118
+  server: 109.122.240.157
+  type: socks5
+  udp: true
+- name: 46.100.44.35:1086
+  port: 1086
+  server: 46.100.44.35
+  type: socks5
+  udp: true
+- name: 37.32.26.209:10808
+  port: 10808
+  server: 37.32.26.209
+  type: socks5
+  udp: true
+- name: 80.210.50.126:9999
+  port: 9999
+  server: 80.210.50.126
+  type: socks5
+  udp: true
+- name: 46.38.138.184:1080
+  port: 1080
+  server: 46.38.138.184
+  type: socks5
+  udp: true
+- name: 195.146.33.226:10808
+  port: 10808
+  server: 195.146.33.226
+  type: socks5
+  udp: true
+- name: 81.29.249.82:5071
+  port: 5071
+  server: 81.29.249.82
+  type: socks5
+  udp: true
+- name: 195.158.230.124:10803
+  port: 10803
+  server: 195.158.230.124
+  type: socks5
+  udp: true
+- name: 188.213.196.103:10808
+  port: 10808
+  server: 188.213.196.103
+  type: socks5
+  udp: true
+- name: 2.184.51.130:10800
+  port: 10800
+  server: 2.184.51.130
+  type: socks5
+  udp: true
+- name: 46.209.207.148:8080
+  port: 8080
+  server: 46.209.207.148
+  type: http
+  udp: true
+- name: 46.209.15.187:8080
+  port: 8080
+  server: 46.209.15.187
+  type: http
+  udp: true
 proxy-groups:
 - interval: 300
   name: 🚀 Auto Select
@@ -390,6 +460,20 @@ proxy-groups:
   - 188.136.208.253:8080
   - 85.133.162.34:8080
   - 78.157.46.76:8090
+  - 46.209.207.158:8080
+  - 46.209.15.187:8080
+  - 109.122.240.157:8118
+  - 46.100.44.35:1086
+  - 37.32.26.209:10808
+  - 80.210.50.126:9999
+  - 46.38.138.184:1080
+  - 195.146.33.226:10808
+  - 81.29.249.82:5071
+  - 195.158.230.124:10803
+  - 188.213.196.103:10808
+  - 2.184.51.130:10800
+  - 46.209.207.148:8080
+  - 46.209.15.187:8080
   type: url-test
   url: http://www.gstatic.com/generate_204
 - name: 🌍 Proxy
