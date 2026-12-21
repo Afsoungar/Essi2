@@ -1,221 +1,9 @@
 metadata:
-  active_proxies: 12
-  generated: '2026-12-20T19:40:21.009589'
+  active_proxies: 8
+  generated: '2026-12-21T01:43:08.312944'
   source: Iran Proxy Manager
-  total_proxies: 100
+  total_proxies: 74
 proxies:
-- name: 81.90.144.170:9000 (9203ms)
-  port: 9000
-  server: 81.90.144.170
-  type: http
-  udp: true
-- name: 93.118.165.134:1081
-  port: 1081
-  server: 93.118.165.134
-  type: http
-  udp: true
-- name: 5.200.77.186:1081
-  port: 1081
-  server: 5.200.77.186
-  type: http
-  udp: true
-- name: 84.241.16.13:1080
-  port: 1080
-  server: 84.241.16.13
-  type: socks5
-  udp: true
-- name: 93.118.160.1:1080
-  port: 1080
-  server: 93.118.160.1
-  type: socks5
-  udp: true
-- name: 93.118.165.134:1080
-  port: 1080
-  server: 93.118.165.134
-  type: socks5
-  udp: true
-- name: 84.241.16.13:1081
-  port: 1081
-  server: 84.241.16.13
-  type: socks5
-  udp: true
-- name: 93.118.165.134:1081
-  port: 1081
-  server: 93.118.165.134
-  type: socks5
-  udp: true
-- name: 79.127.99.82:8080
-  port: 8080
-  server: 79.127.99.82
-  type: http
-  udp: true
-- alterId: 4
-  cipher: auto
-  name: 37.32.23.122:443
-  network: ws
-  port: 443
-  server: 37.32.23.122
-  sni: 37.32.23.122
-  tls: true
-  type: vmess
-  udp: true
-  uuid: d12bc882-43c7-415e-87c5-2a7fdc8371c0
-  ws-opts:
-    headers:
-      Host: 37.32.23.122
-    path: /websocket/
-- alterId: 4
-  cipher: auto
-  name: 185.143.233.114:80 (100ms)
-  network: ws
-  port: 80
-  server: 185.143.233.114
-  tls: false
-  type: vmess
-  udp: true
-  uuid: cf7f2d7c-d4f8-469a-bfd5-97484bb98d2c
-  ws-opts:
-    headers:
-      Host: 185.143.233.114
-    path: /
-- alterId: 4
-  cipher: auto
-  name: 185.24.255.24:80
-  network: ws
-  port: 80
-  server: 185.24.255.24
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 80abb903-24e0-4dbd-9c2f-a57e9a267555
-  ws-opts:
-    headers:
-      Host: 185.24.255.24
-    path: /ws
-- name: 94.183.225.242:30000
-  port: 30000
-  server: 94.183.225.242
-  type: socks5
-  udp: true
-- name: 93.118.116.54:1081
-  port: 1081
-  server: 93.118.116.54
-  type: socks5
-  udp: true
-- name: 81.90.158.110:3129
-  port: 3129
-  server: 81.90.158.110
-  type: http
-  udp: true
-- name: 94.183.6.226:9090
-  port: 9090
-  server: 94.183.6.226
-  type: http
-  udp: true
-- name: 178.252.171.226:8080
-  port: 8080
-  server: 178.252.171.226
-  type: http
-  udp: true
-- name: 89.46.219.133:8080
-  port: 8080
-  server: 89.46.219.133
-  type: http
-  udp: true
-- name: 94.183.225.242:30000
-  port: 30000
-  server: 94.183.225.242
-  type: http
-  udp: true
-- name: 78.39.253.48:8080
-  port: 8080
-  server: 78.39.253.48
-  type: http
-  udp: true
-- name: 185.187.48.202:1080
-  port: 1080
-  server: 185.187.48.202
-  type: socks5
-  udp: true
-- name: 87.107.68.231:1081
-  port: 1081
-  server: 87.107.68.231
-  type: socks5
-  udp: true
-- name: 2.179.71.54:1080 (1294ms)
-  port: 1080
-  server: 2.179.71.54
-  type: socks5
-  udp: true
-- name: 93.118.123.196:1080
-  port: 1080
-  server: 93.118.123.196
-  type: socks5
-  udp: true
-- name: 93.118.116.54:1080
-  port: 1080
-  server: 93.118.116.54
-  type: socks5
-  udp: true
-- name: 5.144.133.195:9050
-  port: 9050
-  server: 5.144.133.195
-  type: socks5
-  udp: true
-- name: 94.183.150.152:1080 (1044ms)
-  port: 1080
-  server: 94.183.150.152
-  type: socks5
-  udp: true
-- name: 84.241.25.131:10808
-  port: 10808
-  server: 84.241.25.131
-  type: socks5
-  udp: true
-- name: 37.32.43.137:1080
-  port: 1080
-  server: 37.32.43.137
-  type: socks5
-  udp: true
-- name: 5.200.72.61:3129
-  port: 3129
-  server: 5.200.72.61
-  type: http
-  udp: true
-- alterId: 4
-  cipher: auto
-  name: 185.143.234.120:80 (31ms)
-  network: ws
-  port: 80
-  server: 185.143.234.120
-  tls: false
-  type: vmess
-  udp: true
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-  ws-opts:
-    headers:
-      Host: koochehpas.com
-    path: /graphql
-- name: 5.63.9.218:10818
-  port: 10818
-  server: 5.63.9.218
-  type: http
-  udp: true
-- name: 81.12.28.35:3129
-  port: 3129
-  server: 81.12.28.35
-  type: http
-  udp: true
-- name: 93.118.114.103:1081
-  port: 1081
-  server: 93.118.114.103
-  type: http
-  udp: true
-- name: 5.200.72.62:3129
-  port: 3129
-  server: 5.200.72.62
-  type: http
-  udp: true
 - name: 93.118.127.155:1081
   port: 1081
   server: 93.118.127.155
@@ -541,45 +329,55 @@ proxies:
   server: 185.109.244.69
   type: socks5
   udp: true
+- name: 46.167.152.163:1081
+  port: 1081
+  server: 46.167.152.163
+  type: socks5
+  udp: true
+- name: 46.167.152.163:1081
+  port: 1081
+  server: 46.167.152.163
+  type: http
+  udp: true
+- name: 46.209.207.147:8080 (8082ms)
+  port: 8080
+  server: 46.209.207.147
+  type: http
+  udp: true
+- name: 46.167.149.108:1081
+  port: 1081
+  server: 46.167.149.108
+  type: http
+  udp: true
+- name: 86.104.84.62:8080
+  port: 8080
+  server: 86.104.84.62
+  type: http
+  udp: true
+- name: 46.167.152.163:1080
+  port: 1080
+  server: 46.167.152.163
+  type: socks5
+  udp: true
+- name: 5.200.72.61:3129
+  port: 3129
+  server: 5.200.72.61
+  type: http
+  udp: true
+- name: 5.63.9.218:10818
+  port: 10818
+  server: 5.63.9.218
+  type: http
+  udp: true
+- name: 79.127.99.82:8080
+  port: 8080
+  server: 79.127.99.82
+  type: http
+  udp: true
 proxy-groups:
 - interval: 300
   name: 🚀 Auto Select
   proxies:
-  - 81.90.144.170:9000 (9203ms)
-  - 93.118.165.134:1081
-  - 5.200.77.186:1081
-  - 84.241.16.13:1080
-  - 93.118.160.1:1080
-  - 93.118.165.134:1080
-  - 84.241.16.13:1081
-  - 93.118.165.134:1081
-  - 79.127.99.82:8080
-  - 37.32.23.122:443
-  - 185.143.233.114:80 (100ms)
-  - 185.24.255.24:80
-  - 94.183.225.242:30000
-  - 93.118.116.54:1081
-  - 81.90.158.110:3129
-  - 94.183.6.226:9090
-  - 178.252.171.226:8080
-  - 89.46.219.133:8080
-  - 94.183.225.242:30000
-  - 78.39.253.48:8080
-  - 185.187.48.202:1080
-  - 87.107.68.231:1081
-  - 2.179.71.54:1080 (1294ms)
-  - 93.118.123.196:1080
-  - 93.118.116.54:1080
-  - 5.144.133.195:9050
-  - 94.183.150.152:1080 (1044ms)
-  - 84.241.25.131:10808
-  - 37.32.43.137:1080
-  - 5.200.72.61:3129
-  - 185.143.234.120:80 (31ms)
-  - 5.63.9.218:10818
-  - 81.12.28.35:3129
-  - 93.118.114.103:1081
-  - 5.200.72.62:3129
   - 93.118.127.155:1081
   - 109.122.240.157:8118
   - 93.118.114.103:1080
@@ -645,6 +443,15 @@ proxy-groups:
   - 85.9.87.26:8080
   - 84.241.2.96:1080
   - 185.109.244.69:8080
+  - 46.167.152.163:1081
+  - 46.167.152.163:1081
+  - 46.209.207.147:8080 (8082ms)
+  - 46.167.149.108:1081
+  - 86.104.84.62:8080
+  - 46.167.152.163:1080
+  - 5.200.72.61:3129
+  - 5.63.9.218:10818
+  - 79.127.99.82:8080
   type: url-test
   url: http://www.gstatic.com/generate_204
 - name: 🌍 Proxy
