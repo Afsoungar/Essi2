@@ -1,8 +1,8 @@
 metadata:
   active_proxies: 11
-  generated: '2026-12-22T03:57:33.551767'
+  generated: '2026-12-22T16:18:18.416762'
   source: Iran Proxy Manager
-  total_proxies: 64
+  total_proxies: 87
 proxies:
 - name: 188.136.208.253:8080
   port: 8080
@@ -361,6 +361,121 @@ proxies:
   server: 94.183.150.152
   type: socks5
   udp: true
+- name: 85.185.48.55:1081
+  port: 1081
+  server: 85.185.48.55
+  type: socks5
+  udp: true
+- name: 46.209.15.187:8080
+  port: 8080
+  server: 46.209.15.187
+  type: http
+  udp: true
+- name: 81.12.89.73:4153
+  port: 4153
+  server: 81.12.89.73
+  type: http
+  udp: true
+- name: 46.100.44.35:1086
+  port: 1086
+  server: 46.100.44.35
+  type: http
+  udp: true
+- name: 94.183.150.152:1081
+  port: 1081
+  server: 94.183.150.152
+  type: http
+  udp: true
+- name: 81.12.28.35:3129
+  port: 3129
+  server: 81.12.28.35
+  type: http
+  udp: true
+- name: 185.118.153.110:8080
+  port: 8080
+  server: 185.118.153.110
+  type: socks5
+  udp: true
+- name: 188.136.154.199:7060
+  port: 7060
+  server: 188.136.154.199
+  type: socks5
+  udp: true
+- name: 93.118.106.103:1080
+  port: 1080
+  server: 93.118.106.103
+  type: socks5
+  udp: true
+- name: 45.135.241.234:1081
+  port: 1081
+  server: 45.135.241.234
+  type: socks5
+  udp: true
+- name: 37.32.26.209:10808
+  port: 10808
+  server: 37.32.26.209
+  type: socks5
+  udp: true
+- name: 80.210.50.126:9999
+  port: 9999
+  server: 80.210.50.126
+  type: socks5
+  udp: true
+- name: 46.38.138.184:1080
+  port: 1080
+  server: 46.38.138.184
+  type: socks5
+  udp: true
+- name: 91.92.129.8:10808
+  port: 10808
+  server: 91.92.129.8
+  type: socks5
+  udp: true
+- name: 195.146.33.226:10808
+  port: 10808
+  server: 195.146.33.226
+  type: socks5
+  udp: true
+- name: 62.60.210.173:1080
+  port: 1080
+  server: 62.60.210.173
+  type: socks5
+  udp: true
+- name: 81.29.249.82:5071
+  port: 5071
+  server: 81.29.249.82
+  type: socks5
+  udp: true
+- name: 195.158.230.124:10803
+  port: 10803
+  server: 195.158.230.124
+  type: socks5
+  udp: true
+- name: 188.213.196.103:10808
+  port: 10808
+  server: 188.213.196.103
+  type: socks5
+  udp: true
+- name: 2.184.51.130:10800
+  port: 10800
+  server: 2.184.51.130
+  type: socks5
+  udp: true
+- name: 178.252.171.229:8080
+  port: 8080
+  server: 178.252.171.229
+  type: http
+  udp: true
+- name: 31.14.124.45:8080
+  port: 8080
+  server: 31.14.124.45
+  type: http
+  udp: true
+- name: 93.118.165.134:1081
+  port: 1081
+  server: 93.118.165.134
+  type: socks5
+  udp: true
 proxy-groups:
 - interval: 300
   name: 🚀 Auto Select
@@ -429,6 +544,29 @@ proxy-groups:
   - 185.109.244.69:8080
   - 79.127.30.251:8080 (1832ms)
   - 94.183.150.152:1081
+  - 85.185.48.55:1081
+  - 46.209.15.187:8080
+  - 81.12.89.73:4153
+  - 46.100.44.35:1086
+  - 94.183.150.152:1081
+  - 81.12.28.35:3129
+  - 185.118.153.110:8080
+  - 188.136.154.199:7060
+  - 93.118.106.103:1080
+  - 45.135.241.234:1081
+  - 37.32.26.209:10808
+  - 80.210.50.126:9999
+  - 46.38.138.184:1080
+  - 91.92.129.8:10808
+  - 195.146.33.226:10808
+  - 62.60.210.173:1080
+  - 81.29.249.82:5071
+  - 195.158.230.124:10803
+  - 188.213.196.103:10808
+  - 2.184.51.130:10800
+  - 178.252.171.229:8080
+  - 31.14.124.45:8080
+  - 93.118.165.134:1081
   type: url-test
   url: http://www.gstatic.com/generate_204
 - name: 🌍 Proxy
