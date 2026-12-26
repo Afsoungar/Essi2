@@ -1,8 +1,8 @@
 metadata:
-  active_proxies: 15
-  generated: '2026-12-26T02:36:44.238737'
+  active_proxies: 16
+  generated: '2026-12-26T15:27:13.619037'
   source: Iran Proxy Manager
-  total_proxies: 110
+  total_proxies: 118
 proxies:
 - alterId: 4
   cipher: auto
@@ -600,6 +600,46 @@ proxies:
   server: 178.252.171.226
   type: http
   udp: true
+- name: 5.200.77.186:1081
+  port: 1081
+  server: 5.200.77.186
+  type: socks5
+  udp: true
+- name: 84.241.16.13:1081
+  port: 1081
+  server: 84.241.16.13
+  type: socks5
+  udp: true
+- name: 78.38.67.211:3636
+  port: 3636
+  server: 78.38.67.211
+  type: http
+  udp: true
+- name: 93.118.148.135:1081
+  port: 1081
+  server: 93.118.148.135
+  type: http
+  udp: true
+- name: 84.241.16.13:1081
+  port: 1081
+  server: 84.241.16.13
+  type: http
+  udp: true
+- name: 46.209.217.108:8088
+  port: 8088
+  server: 46.209.217.108
+  type: socks5
+  udp: true
+- name: 176.117.107.110:7777 (713ms)
+  port: 7777
+  server: 176.117.107.110
+  type: socks5
+  udp: true
+- name: 85.185.48.55:1081
+  port: 1081
+  server: 85.185.48.55
+  type: socks5
+  udp: true
 proxy-groups:
 - interval: 300
   name: 🚀 Auto Select
@@ -714,6 +754,14 @@ proxy-groups:
   - 93.118.123.196:1081
   - 81.90.158.110:3129
   - 178.252.171.226:8080
+  - 5.200.77.186:1081
+  - 84.241.16.13:1081
+  - 78.38.67.211:3636
+  - 93.118.148.135:1081
+  - 84.241.16.13:1081
+  - 46.209.217.108:8088
+  - 176.117.107.110:7777 (713ms)
+  - 85.185.48.55:1081
   type: url-test
   url: http://www.gstatic.com/generate_204
 - name: 🌍 Proxy
