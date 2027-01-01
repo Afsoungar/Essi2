@@ -962,15 +962,158 @@ proxies:
   udp: true
   ping: 0
   source: https://api.proxyscrape.com/v2/?request=displayproxies&protocol=socks5&timeout=10000&country=all
+- name: 93.118.123.196:1081
+  type: socks5
+  server: 93.118.123.196
+  port: 1081
+  added_date: '2027-01-01'
+  last_checked: '2027-01-01'
+  is_active: false
+  country: IR
+  udp: true
+  ping: 0
+  source: https://api.proxyscrape.com/v2/?request=displayproxies&protocol=socks5&country=IR
+- name: 78.39.253.48:8080
+  type: http
+  server: 78.39.253.48
+  port: 8080
+  added_date: '2027-01-01'
+  last_checked: '2027-01-01'
+  is_active: false
+  country: IR
+  udp: true
+  ping: 0
+  source: https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&country=IR
+- name: 93.115.148.195:8080 (11321ms)
+  type: http
+  server: 93.115.148.195
+  port: 8080
+  added_date: '2027-01-01'
+  last_checked: '2027-01-01'
+  is_active: true
+  country: IR
+  udp: true
+  ping: 11321
+  source: https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&country=IR
+- name: 79.127.30.251:8080 (1970ms)
+  type: http
+  server: 79.127.30.251
+  port: 8080
+  added_date: '2027-01-01'
+  last_checked: '2027-01-01'
+  is_active: true
+  country: IR
+  udp: true
+  ping: 1970
+  source: https://api.proxyscrape.com/v2/?request=displayproxies&protocol=https&country=IR
+- name: 5.198.179.172:10800
+  type: socks5
+  server: 5.198.179.172
+  port: 10800
+  added_date: '2027-01-01'
+  last_checked: '2027-01-01'
+  is_active: false
+  country: IR
+  udp: true
+  ping: 0
+  source: https://raw.githubusercontent.com/TheSpeedX/SOCKS-List/master/socks5.txt
+- name: 178.252.134.190:3128
+  type: socks5
+  server: 178.252.134.190
+  port: 3128
+  added_date: '2027-01-01'
+  last_checked: '2027-01-01'
+  is_active: false
+  country: IR
+  udp: true
+  ping: 0
+  source: https://raw.githubusercontent.com/TheSpeedX/SOCKS-List/master/socks5.txt
+- name: 46.209.207.148:8080
+  type: socks5
+  server: 46.209.207.148
+  port: 8080
+  added_date: '2027-01-01'
+  last_checked: '2027-01-01'
+  is_active: false
+  country: IR
+  udp: true
+  ping: 0
+  source: https://raw.githubusercontent.com/TheSpeedX/SOCKS-List/master/socks5.txt
+- name: 185.118.153.110:8080
+  type: socks5
+  server: 185.118.153.110
+  port: 8080
+  added_date: '2027-01-01'
+  last_checked: '2027-01-01'
+  is_active: false
+  country: IR
+  udp: true
+  ping: 0
+  source: https://raw.githubusercontent.com/TheSpeedX/SOCKS-List/master/socks5.txt
+- name: 188.136.154.199:7060
+  type: socks5
+  server: 188.136.154.199
+  port: 7060
+  added_date: '2027-01-01'
+  last_checked: '2027-01-01'
+  is_active: false
+  country: IR
+  udp: true
+  ping: 0
+  source: https://raw.githubusercontent.com/TheSpeedX/SOCKS-List/master/socks5.txt
+- name: 185.112.35.184:3128
+  type: socks5
+  server: 185.112.35.184
+  port: 3128
+  added_date: '2027-01-01'
+  last_checked: '2027-01-01'
+  is_active: false
+  country: IR
+  udp: true
+  ping: 0
+  source: https://raw.githubusercontent.com/TheSpeedX/SOCKS-List/master/socks5.txt
+- name: 46.209.207.151:8080
+  type: socks5
+  server: 46.209.207.151
+  port: 8080
+  added_date: '2027-01-01'
+  last_checked: '2027-01-01'
+  is_active: false
+  country: IR
+  udp: true
+  ping: 0
+  source: https://raw.githubusercontent.com/TheSpeedX/SOCKS-List/master/socks5.txt
+- name: 86.104.84.62:8080
+  type: http
+  server: 86.104.84.62
+  port: 8080
+  added_date: '2027-01-01'
+  last_checked: '2027-01-01'
+  is_active: false
+  country: IR
+  udp: true
+  ping: 0
+  source: https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all
+- name: 91.92.131.115:1081
+  type: socks5
+  server: 91.92.131.115
+  port: 1081
+  added_date: '2027-01-01'
+  last_checked: '2027-01-01'
+  is_active: false
+  country: IR
+  udp: true
+  ping: 0
+  source: https://api.proxyscrape.com/v2/?request=displayproxies&protocol=socks5&timeout=10000&country=all
 metadata:
-  total_count: 84
-  active_count: 6
-  last_updated: '2027-01-01 03:50:52'
+  total_count: 97
+  active_count: 8
+  last_updated: '2027-01-01 17:53:06'
   retention_days: 3
   min_proxies: 50
   sources_used: 23
   log_retention_days: 14
-  log_file: output/logs/proxy_update_20270101_015018.log
+  log_file: output/logs/proxy_update_20270101_154121.log
   clash_compatible: true
   alterId_min: 4
   udp_enabled: true
